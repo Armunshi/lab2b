@@ -1,5 +1,5 @@
-Classic Burger 10
-Garden Salad   5
-Tofu Burger   9
-Vegan Wrap    8
+Classic Burger $10.00
+Garden Salad   $05.00
+Tofu Burger    $09.00
+Vegan Wrap     $08.00
 
