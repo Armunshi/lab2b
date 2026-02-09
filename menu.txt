@@ -1,5 +1,5 @@
-Classic Burger
-Garden Salad
-Tofu Burger
-Vegan Wrap
+Classic Burger 10
+Garden Salad   5
+Tofu Burger   9
+Vegan Wrap    8
 
